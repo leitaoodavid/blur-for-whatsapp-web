@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blur for WhatsApp Web</title>
+  <link rel="stylesheet" href="../css/popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1>BLUR FOR<br>WHATSAPP WEB</h1>
+  </div>
+
+  <!-- Main Toggle -->
+  <div class="main-toggle">
+    <h2>Activate Extension</h2>
+    <div class="setting-controls">
+      <input type="checkbox" id="on" data-style="on">
+      <label for="on" class="toggle" title="Enable/disable extension. You must activate the extension to use the privacy features below"></label>
+    </div>
+  </div>
+
+  <!-- Settings -->
+  <div class="settings-container">
+    <ul class="settings-list">
+      <li class="setting-item">
+        <div class="setting-label">Toggle Messages</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="messages" data-style="messages">
+          <label for="messages" class="toggle" title="Blurs all messages in chat"></label>
+        </div>
+      </li>
+
+      <li class="setting-item">
+        <div class="setting-label">Toggle Messages Preview</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="messagesPreview" data-style="messagesPreview">
+          <label for="messagesPreview" class="toggle" title="Blurs message previews on the left"></label>
+        </div>
+      </li>
+
+      <li class="setting-item">
+        <div class="setting-label">Toggle Media Preview</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="mediaPreview" data-style="mediaPreview">
+          <label for="mediaPreview" class="toggle" title="Blurs images, videos, stickers and documents"></label>
+        </div>
+      </li>
+
+      <li class="setting-item">
+        <div class="setting-label">Toggle Profile Pic</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="profilePic" data-style="profilePic">
+          <label for="profilePic" class="toggle" title="Blurs all profile pictures"></label>
+        </div>
+      </li>
+
+      <li class="setting-item">
+        <div class="setting-label">Toggle Name</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="name" data-style="name">
+          <label for="name" class="toggle" title="Blurs group and user names"></label>
+        </div>
+      </li>
+
+      <li class="setting-item">
+        <div class="setting-label">Toggle Text Input</div>
+        <div class="setting-controls">
+          <input type="checkbox" id="textInput" data-style="textInput">
+          <label for="textInput" class="toggle" title="Makes text input field lighter to make it hard to read"></label>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>
+      <a href="mailto:codebymiranda@gmail.com" target="_blank">Bugs</a>
+      -
+      <a href="https://github.com/leitaoodavid" target="_blank">GitHub</a>
+    </p>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

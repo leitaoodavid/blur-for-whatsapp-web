@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "Blur for WhatsApp Web",
+  "description": "Minimalist extension that adds privacy to WhatsApp Web through intelligent blur",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Blur for WhatsApp Web",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "24": "images/icon24.png",
+      "32": "images/icon32.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "32": "images/icon32.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "scripts/contentScriptLoader.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "scripts/mainWorldErrorHandler.js"
+      ],
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "css/privacy.css",
+        "images/*",
+        "scripts/contentScript.js",
+        "shared/constants.js",
+        "shared/browserCompat.js"
+      ],
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ]
+    }
+  ],
+  "commands": {
+    "toggle-extension": {
+      "suggested_key": {
+        "default": "Alt+X"
+      },
+      "description": "Toggle privacy extension on/off"
+    }
+  }
+}

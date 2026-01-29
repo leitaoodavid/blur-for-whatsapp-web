@@ -1,0 +1,222 @@
+/* Privacy Extension for WhatsApp Web - CSS */
+
+/* ========================================
+   MESSAGES - Enabled when pfwa-messages class is on body
+   ======================================== */
+
+body.pfwa-messages div._amk4 > ._amk6 /* normal message text */,
+body.pfwa-messages div._amk4 ._am2s /* sticker message */,
+body.pfwa-messages span._amk7 /* Tail-out */ {
+  filter: blur(8px) grayscale(1) !important;
+  transition-delay: 0s !important;
+}
+
+body.pfwa-messages div._amk4 > ._amk6:hover /* normal message text */,
+body.pfwa-messages div._amk4 ._am2s:hover /* sticker message */,
+body.pfwa-messages span._amk7:hover /* Tail-out */ {
+  filter: blur(0) grayscale(0) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   MESSAGES PREVIEW - Enabled when pfwa-messagesPreview class is on body
+   ======================================== */
+
+body.pfwa-messagesPreview div._amk4 > ._amk6 :is(div, button)[role="button"]:not(.x13yyeie, ._ak3u, [data-js-context-icon], .x1a06ls3),
+body.pfwa-messagesPreview div._ak4o,
+body.pfwa-messagesPreview div._ahy5 > div,
+body.pfwa-messagesPreview div._ak15 > ._ahwq,
+body.pfwa-messagesPreview span._ajxd._ajxk > ._ajxj._ajxd,
+body.pfwa-messagesPreview div.xz9dduz > div:first-child,
+body.pfwa-messagesPreview div._ajwt > div:first-child > div:nth-child(2) > div,
+body.pfwa-messagesPreview div._ak3i,
+body.pfwa-messagesPreview div._ajwt .xm0mufa > div,
+body.pfwa-messagesPreview div.x78zum5.xdt5ytf.x1odjw0f.x1iyjqo2 > div[role="dialog"],
+body.pfwa-messagesPreview span.x78zum5.x1cy8zhl {
+  filter: blur(6px) grayscale(1) !important;
+  transition: initial !important;
+  transition-delay: 0s !important;
+}
+
+body.pfwa-messagesPreview div._amk4 > ._amk6 :is(div, button)[role="button"]:not(.x13yyeie, ._ak3u, [data-js-context-icon], .x1a06ls3):hover,
+body.pfwa-messagesPreview div._ak4o:hover,
+body.pfwa-messagesPreview div._ahy5 > div:hover,
+body.pfwa-messagesPreview div._ak15 > ._ahwq:hover,
+body.pfwa-messagesPreview span._ajxd._ajxk > ._ajxj._ajxd:hover,
+body.pfwa-messagesPreview div.xz9dduz > div:first-child:hover,
+body.pfwa-messagesPreview div._ajwt > div:first-child > div:nth-child(2) > div:hover,
+body.pfwa-messagesPreview div._ak3i:hover,
+body.pfwa-messagesPreview div._ajwt .xm0mufa > div:hover,
+body.pfwa-messagesPreview div.x78zum5.xdt5ytf.x1odjw0f.x1iyjqo2 > div[role="dialog"]:hover,
+body.pfwa-messagesPreview span.x78zum5.x1cy8zhl:hover {
+  filter: blur(0) grayscale(0) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   MEDIA PREVIEW - Enabled when pfwa-mediaPreview class is on body
+   ======================================== */
+
+body.pfwa-mediaPreview div._amk4 > ._amk6 :is(div, button)[role="button"][class]:not(.x13yyeie, .x1dxgm4b, .x7fhd9j, ._ak3u, ._aju3, [data-js-context-icon], .x1a06ls3, .x6ikm8r.x10wlt62.xlyipyv),
+body.pfwa-mediaPreview div._aju3 ._agtn > div,
+body.pfwa-mediaPreview div._aju3 .x1ozewix,
+body.pfwa-mediaPreview div._aju3 .x1ozewix + span,
+body.pfwa-mediaPreview div._aju3 span._ajxd._ajxk,
+body.pfwa-mediaPreview div._ak4o,
+body.pfwa-mediaPreview div._ahy5 > div,
+body.pfwa-mediaPreview div._ak15 > ._ahwq,
+body.pfwa-mediaPreview span._ajxd._ajxk > ._ajxj._ajxd,
+body.pfwa-mediaPreview div.xz9dduz > div:first-child,
+body.pfwa-mediaPreview div._ajwt > div:first-child > div:nth-child(2) > div,
+body.pfwa-mediaPreview div._ak3i,
+body.pfwa-mediaPreview div._ajwt .xm0mufa > div {
+  filter: blur(12px) grayscale(1) !important;
+  transition: initial !important;
+  transition-delay: 0s !important;
+}
+
+body.pfwa-mediaPreview div._amk4 > ._amk6:hover :is(div, button)[role="button"][class]:not(.x13yyeie, .x1dxgm4b, .x7fhd9j, ._ak3u, ._aju3, [data-js-context-icon], .x1a06ls3, .x6ikm8r.x10wlt62.xlyipyv),
+body.pfwa-mediaPreview div._aju3:hover ._agtn > div,
+body.pfwa-mediaPreview div._aju3:hover .x1ozewix,
+body.pfwa-mediaPreview div._aju3:hover .x1ozewix + span,
+body.pfwa-mediaPreview div._aju3:hover span._ajxd._ajxk,
+body.pfwa-mediaPreview div._ak4o:hover,
+body.pfwa-mediaPreview div._ahy5 > div:hover,
+body.pfwa-mediaPreview div._ak15 > ._ahwq:hover,
+body.pfwa-mediaPreview span._ajxd._ajxk > ._ajxj._ajxd:hover,
+body.pfwa-mediaPreview div.xz9dduz > div:first-child:hover,
+body.pfwa-mediaPreview div._ajwt > div:first-child > div:nth-child(2) > div:hover,
+body.pfwa-mediaPreview div._ak3i:hover,
+body.pfwa-mediaPreview div._ajwt .xm0mufa > div:hover {
+  filter: blur(0) grayscale(0) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   PROFILE PICTURES - Enabled when pfwa-profilePic class is on body
+   ======================================== */
+
+body.pfwa-profilePic div[role="listitem"] ._ak8h,
+body.pfwa-profilePic div[role="button"][class=""] ._ak8h,
+body.pfwa-profilePic div[role="dialog"] ._ak8h,
+body.pfwa-profilePic header._amid div[role="button"]:first-child > div,
+body.pfwa-profilePic div._amk4 > div[role="button"],
+body.pfwa-profilePic div._ahz2,
+body.pfwa-profilePic div.x2lah0s.x1c4vz4f.xdl72j9.x194xeti,
+body.pfwa-profilePic div._ak4m,
+body.pfwa-profilePic div.overlay ._ak8h,
+body.pfwa-profilePic div._ak8n > div._ak8h > div > div,
+body.pfwa-profilePic div.x1c9tyrk.xeusxvb.x1pahc9y.x1ertn4p.x1nobqc8.xgd8bvy.x1fgtraw.x7wzq59.x1eu8d0j,
+body.pfwa-profilePic div.x1n2onr6.x1c9tyrk.xeusxvb.x1pahc9y.x1ertn4p {
+  filter: blur(5px) grayscale(1) !important;
+  transition-delay: 0s !important;
+}
+
+body.pfwa-profilePic div[role="listitem"] ._ak8h:hover,
+body.pfwa-profilePic div[role="button"][class=""] ._ak8h:hover,
+body.pfwa-profilePic div[role="dialog"] ._ak8h:hover,
+body.pfwa-profilePic header._amid div[role="button"]:first-child > div:hover,
+body.pfwa-profilePic div._amk4 > div[role="button"]:hover,
+body.pfwa-profilePic div._ahz2:hover,
+body.pfwa-profilePic div.x2lah0s.x1c4vz4f.xdl72j9.x194xeti:hover,
+body.pfwa-profilePic div._ak4m:hover,
+body.pfwa-profilePic div.overlay ._ak8h:hover,
+body.pfwa-profilePic div._ak8n > div._ak8h > div > div:hover,
+body.pfwa-profilePic div.x1c9tyrk.xeusxvb.x1pahc9y.x1ertn4p.x1nobqc8.xgd8bvy.x1fgtraw.x7wzq59.x1eu8d0j:hover,
+body.pfwa-profilePic div.x1n2onr6.x1c9tyrk.xeusxvb.x1pahc9y.x1ertn4p:hover {
+  filter: blur(0) grayscale(0) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   NAMES - Enabled when pfwa-name class is on body
+   ======================================== */
+
+body.pfwa-name div[role="listitem"] ._ak8q,
+body.pfwa-name div[role="button"][class=""] ._ak8q,
+body.pfwa-name div[role="dialog"] ._ak8q,
+body.pfwa-name div[role="dialog"] div.copyable-text,
+body.pfwa-name div[role="listitem"] ._am_2,
+body.pfwa-name div[role="button"].x78zum5.xdt5ytf.x1iyjqo2.xl56j7k.xeuugli > div:nth-child(1),
+body.pfwa-name div[role="button"].x78zum5.xdt5ytf.x1iyjqo2.xl56j7k.xeuugli > div:nth-child(2),
+body.pfwa-name div._ahxj,
+body.pfwa-name div._ahz1,
+body.pfwa-name div.xs83m0k.x1iyjqo2.xdl72j9.x18wx58x.x6ikm8r.x10wlt62,
+body.pfwa-name div.overlay ._ak8q,
+body.pfwa-name h2.xngnso2.x1fcty0u.x2b8uid,
+body.pfwa-name div.x2b8uid.x193iq5w.xqmxbcd,
+body.pfwa-name div.x1evy7pa.x1gslohp,
+body.pfwa-name span.x1lkfr7t.xdbd6k5.x1fcty0u.xw2npq5:nth-child(2),
+body.pfwa-name div.x1evy7pa.x1kgmq87.x2b8uid,
+body.pfwa-name div.xlm9qay.x1s688f.x1e56ztr,
+body.pfwa-name div.xlm9qay.x1s688f.x1e56ztr + div,
+body.pfwa-name div.x2b8uid > .xzueoph + div,
+body.pfwa-name div.xkhd6sd:not([role]) > ._ajxu > div,
+body.pfwa-name div.xkhd6sd._ajxt > ._ajxu > div,
+body.pfwa-name div._ak1d > div:first-child > div:first-child > :not(:first-child),
+body.pfwa-name div._ak8o > div._ak8q {
+  filter: blur(4px) grayscale(1) !important;
+  transition-delay: 0s !important;
+}
+
+body.pfwa-name div[role="listitem"] ._ak8q:hover,
+body.pfwa-name div[role="button"][class=""] ._ak8q:hover,
+body.pfwa-name div[role="dialog"] ._ak8q:hover,
+body.pfwa-name div[role="dialog"] div.copyable-text:hover,
+body.pfwa-name div[role="listitem"] ._am_2:hover,
+body.pfwa-name div[role="button"].x78zum5.xdt5ytf.x1iyjqo2.xl56j7k.xeuugli > div:nth-child(1):hover,
+body.pfwa-name div[role="button"].x78zum5.xdt5ytf.x1iyjqo2.xl56j7k.xeuugli > div:nth-child(2):hover,
+body.pfwa-name div._ahxj:hover,
+body.pfwa-name div._ahz1:hover,
+body.pfwa-name div.xs83m0k.x1iyjqo2.xdl72j9.x18wx58x.x6ikm8r.x10wlt62:hover,
+body.pfwa-name div.overlay ._ak8q:hover,
+body.pfwa-name h2.xngnso2.x1fcty0u.x2b8uid:hover,
+body.pfwa-name div.x2b8uid.x193iq5w.xqmxbcd:hover,
+body.pfwa-name div.x1evy7pa.x1gslohp:hover,
+body.pfwa-name span.x1lkfr7t.xdbd6k5.x1fcty0u.xw2npq5:nth-child(2):hover,
+body.pfwa-name div.x1evy7pa.x1kgmq87.x2b8uid:hover,
+body.pfwa-name div.xlm9qay.x1s688f.x1e56ztr:hover,
+body.pfwa-name div.xlm9qay.x1s688f.x1e56ztr + div:hover,
+body.pfwa-name div.x2b8uid > .xzueoph + div:hover,
+body.pfwa-name div.xkhd6sd:not([role]) > ._ajxu > div:hover,
+body.pfwa-name div.xkhd6sd._ajxt > ._ajxu > div:hover,
+body.pfwa-name div._ak1d > div:first-child > div:first-child > :not(:first-child):hover,
+body.pfwa-name div._ak8o > div._ak8q:hover {
+  filter: blur(0) grayscale(0) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   TEXT INPUT - Enabled when pfwa-textInput class is on body
+   ======================================== */
+
+body.pfwa-textInput div._ak1r {
+  filter: grayscale(1) opacity(0.1) !important;
+}
+
+body.pfwa-textInput div._ak1r:hover {
+  filter: grayscale(0) opacity(1) !important;
+  transition-delay: 0.3s !important;
+}
+
+/* ========================================
+   PREVENT CROPPED BLUR
+   ======================================== */
+
+body.pfwa-profilePic div._ak1d > div:first-child > div:first-child /* user profile pic in starred message list */,
+body.pfwa-name div._ak1d > div:first-child > div:first-child /* user/group name in starred message list */ {
+  overflow: visible !important;
+}
+
+/* ========================================
+   PSEUDO BACKGROUNDS FOR STICKERS
+   ======================================== */
+
+body.pfwa-messages div._amk4 ._am2s,
+body.pfwa-messagesPreview span._ajxd._ajxk > ._ajxj._ajxd,
+body.pfwa-messagesPreview span.x78zum5.x1cy8zhl,
+body.pfwa-mediaPreview span._ajxd._ajxk > ._ajxj._ajxd {
+  background-color: var(--incoming-background) !important;
+  border-radius: 7.5px !important;
+  box-shadow: 0 1px 0.5px rgba(0, 0, 0, 0.13) !important;
+}

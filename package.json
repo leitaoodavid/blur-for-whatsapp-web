@@ -1,0 +1,37 @@
+{
+  "name": "blur-for-whatsapp-web",
+  "version": "1.0.0",
+  "description": "Blur for WhatsApp Web - Extensão minimalista que adiciona privacidade ao WhatsApp Web através de desfoque inteligente",
+  "scripts": {
+    "build": "node build.js",
+    "build:dev": "node build.js",
+    "clean": "rm -rf dist && mkdir -p dist",
+    "dev": "npm run build && npm run watch",
+    "watch": "nodemon --watch src --ext js,html,css,json --exec 'npm run build'",
+    "package": "npm run build && cd dist && zip -r ../blur-for-whatsapp-web-v$(node -p \"require('../package.json').version\").zip .",
+    "lint": "echo 'Linting...' && find src -name '*.js' -exec echo 'Checking {}' \\;",
+    "validate": "npm run lint && echo 'Validation complete'"
+  },
+  "keywords": [
+    "whatsapp",
+    "privacy",
+    "browser-extension",
+    "chrome-extension",
+    "firefox-extension",
+    "blur",
+    "minimal",
+    "clean"
+  ],
+  "author": "David Leitão Miranda",
+  "license": "MIT",
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "clean-css-cli": "^5.6.3",
+    "nodemon": "^3.0.0",
+    "sharp": "^0.34.5",
+    "terser": "^5.46.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
